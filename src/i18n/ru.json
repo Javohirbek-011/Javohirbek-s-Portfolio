@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "Главная",
+    "about": "Обо мне",
+    "skills": "Навыки",
+    "projects": "Проекты",
+    "contact": "Контакт"
+  },
+  "hero": {
+    "label": "Frontend Разработчик",
+    "greeting": "Привет, я",
+    "name": "Javohirbek",
+    "roles": ["Frontend Разработчик", "React Разработчик", "UI Энтузиаст"],
+    "bio": "15-летний Frontend Разработчик. Обучался в IT-центре Аль-Хорезми и Codial IT Center — участвовал в реальных веб-проектах. Всегда учусь и развиваюсь.",
+    "downloadCV": "Скачать CV"
+  },
+  "stats": {
+    "experience": "Год опыта",
+    "projects": "Завершённых проектов",
+    "technologies": "Технологий",
+    "commits": "Коммитов кода"
+  },
+  "about": {
+    "title": "Обо мне",
+    "subtitle": "Моя история",
+    "experience": "Опыт",
+    "description": "Я Javohirbek Tojaliyev, 15-летний Frontend Разработчик из Ферганы, Узбекистан. Я очень увлечён веб-разработкой.",
+    "description2": "Обучался в IT-центре Аль-Хорезми и Codial IT Center, участвовал в реальных проектах и получил ценный опыт.",
+    "exp1": "Участвовал в реальных веб-проектах. Создавал адаптивные интерфейсы с React.js и Tailwind CSS.",
+    "exp2": "Изучил основы HTML, CSS, JavaScript и создал свои первые проекты.",
+    "highlights": {
+      "coding": "Чистый Код",
+      "codingDesc": "Пишу поддерживаемый и масштабируемый код",
+      "learning": "Быстро Учусь",
+      "learningDesc": "Всегда изучаю новые технологии"
+    },
+    "facts": {
+      "age": "Возраст",
+      "location": "Местоположение",
+      "email": "Email",
+      "phone": "Телефон"
+    }
+  },
+  "skills": {
+    "title": "Навыки",
+    "subtitle": "Технологии, с которыми я работаю",
+    "learning": "Всегда Учусь",
+    "learningDesc": "Каждый день изучаю что-то новое. Next.js, Node.js и другие — мои следующие цели."
+  },
+  "projects": {
+    "title": "Проекты",
+    "subtitle": "Мои работы",
+    "all": "Все",
+    "web": "Веб",
+    "react": "React",
+    "ecommerce": "E-Commerce",
+    "api": "API",
+    "game": "Игра",
+    "moreOnGithub": "Больше на GitHub",
+    "githubDesc": "Все мои проекты можно посмотреть на GitHub. Open source и личные проекты.",
+    "visitGithub": "Посетить GitHub профиль",
+    "viewCode": "Смотреть код",
+    "viewLive": "Демо"
+  },
+  "contact": {
+    "title": "Контакт",
+    "subtitle": "Напишите мне",
+    "form": {
+      "name": "Ваше имя",
+      "email": "Ваш Email",
+      "message": "Ваше сообщение",
+      "send": "Отправить",
+      "sending": "Отправка...",
+      "success": "Сообщение успешно отправлено!",
+      "error": "Что-то пошло не так. Попробуйте снова."
+    },
+    "info": {
+      "email": "Email",
+      "phone": "Телефон",
+      "location": "Местоположение"
+    }
+  },
+  "footer": {
+    "brand": {
+      "title": "Javohirbek.",
+      "description": "15-летний Frontend Разработчик. Всегда учусь и развиваюсь."
+    },
+    "quickLinks": "Быстрые ссылки",
+    "contactInfo": "Контактная информация",
+    "followMe": "Подписаться",
+    "copyright": "© 2026 Javohirbek Tojaliyev. Все права защищены."
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Men haqimda",
+    "skills": "Ko'nikmalar",
+    "projects": "Loyihalar",
+    "contact": "Bog'lanish"
+  },
+  "hero": {
+    "label": "Frontend Dasturchi",
+    "greeting": "Salom, men",
+    "name": "Javohirbek",
+    "roles": ["Frontend Dasturchi", "React Dasturchi", "UI Ishqibozi"],
+    "bio": "15 yoshli Frontend Dasturchi. Al-Xorazmi IT Markazi va Codial IT Markazida o'qidim — haqiqiy veb-loyihalarda ishtirok etdim. Doimo o'rganaman va rivojlanaman.",
+    "downloadCV": "CV Yuklab olish"
+  },
+  "stats": {
+    "experience": "Yillik tajriba",
+    "projects": "Tugallangan loyihalar",
+    "technologies": "Texnologiyalar",
+    "commits": "Kod commitlar"
+  },
+  "about": {
+    "title": "Men haqimda",
+    "subtitle": "Mening hikoyam",
+    "experience": "Tajriba",
+    "description": "Men Javohirbek Tojaliyev, 15 yoshli Frontend Dasturchiman. Farg'onada yashayman va veb-dasturlashga katta qiziqaman.",
+    "description2": "Al-Xorazmi IT Markazi va Codial IT Markazida ta'lim oldim, haqiqiy loyihalarda ishtirok etdim va ko'plab tajriba to'pladim.",
+    "exp1": "Haqiqiy veb-loyihalarda ishtirok etdim. React.js va Tailwind CSS bilan responsive interfeys yaratdim.",
+    "exp2": "HTML, CSS, JavaScript asoslarini o'rgandim va birinchi loyihalarimni yaratdim.",
+    "highlights": {
+      "coding": "Toza Kod",
+      "codingDesc": "O'qilishi va kengaytirilishi oson kod yozaman",
+      "learning": "Tez O'rganuvchi",
+      "learningDesc": "Har doim yangi texnologiyalarni o'rganaman"
+    },
+    "facts": {
+      "age": "Yosh",
+      "location": "Joylashuv",
+      "email": "Email",
+      "phone": "Telefon"
+    }
+  },
+  "skills": {
+    "title": "Ko'nikmalar",
+    "subtitle": "Men ishlatadigan texnologiyalar",
+    "learning": "Doimo O'rganaman",
+    "learningDesc": "Har kuni yangi narsa o'rganaman. Next.js, Node.js va boshqa texnologiyalar keyingi maqsadlarim."
+  },
+  "projects": {
+    "title": "Loyihalar",
+    "subtitle": "Mening ishlarim",
+    "all": "Barchasi",
+    "web": "Veb",
+    "react": "React",
+    "ecommerce": "E-Commerce",
+    "api": "API",
+    "game": "O'yin",
+    "moreOnGithub": "GitHub'da Ko'proq",
+    "githubDesc": "Barcha loyihalarimni GitHub'da ko'rishingiz mumkin. Open source va shaxsiy loyihalar.",
+    "visitGithub": "GitHub Profilni Ko'rish",
+    "viewCode": "Kodni ko'rish",
+    "viewLive": "Jonli ko'rish"
+  },
+  "contact": {
+    "title": "Bog'lanish",
+    "subtitle": "Menga xabar yuboring",
+    "form": {
+      "name": "Ismingiz",
+      "email": "Email manzilingiz",
+      "message": "Xabaringiz",
+      "send": "Xabar yuborish",
+      "sending": "Yuborilmoqda...",
+      "success": "Xabar muvaffaqiyatli yuborildi!",
+      "error": "Xatolik yuz berdi. Qaytadan urinib ko'ring."
+    },
+    "info": {
+      "email": "Email",
+      "phone": "Telefon",
+      "location": "Joylashuv"
+    }
+  },
+  "footer": {
+    "brand": {
+      "title": "Javohirbek.",
+      "description": "15 yoshli Frontend Dasturchi. Doimo o'rganaman va rivojlanaman."
+    },
+    "quickLinks": "Tezkor havolalar",
+    "contactInfo": "Bog'lanish ma'lumotlari",
+    "followMe": "Ijtimoiy tarmoqlar",
+    "copyright": "© 2026 Javohirbek Tojaliyev. Barcha huquqlar himoyalangan."
+  }
+}
